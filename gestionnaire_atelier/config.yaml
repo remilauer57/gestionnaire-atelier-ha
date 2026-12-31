@@ -1,11 +1,12 @@
 name: "Gestionnaire Atelier"
-version: "1.0.0"
+version: "1.0.1"
 slug: "gestionnaire_atelier"
 description: "Gestionnaire local de quincaillerie, outillage et boîtes de vrac"
 url: "https://github.com/remilauer57/gestionnaire-atelier-ha"
 arch:
   - amd64
 startup: services
+init: false
 boot: auto
 webui: "http://[HOST]:[PORT:8000]"
 ports:
